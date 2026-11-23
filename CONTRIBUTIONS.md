@@ -24,6 +24,16 @@
   <li><code>help</code> <a href="https://github.com/storytold/gridcraft/pull/2971#issuecomment-6531086934">gridcraft #2971</a> — found that ₹ and ₸ still skipped the interface font in cells; fixed as suggested</li>
 </ul>
 
+<h4><a href="https://github.com/ItsNotRexed/Leonida">ItsNotRexed/Leonida</a> <sub>· native PC recompilation of GTA 6 (Xbox version) · Nov 2026</sub></h4>
+<ul>
+  <li><code>merged</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/747">CI: run the Windows runtime tests under Wine on Linux</a></li>
+  <li><code>merged</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/768">make_game: runtime stage on Linux with --runtime-build and a Wine launcher</a></li>
+  <li><code>merged</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/846">CI: Wine job on WineHQ stable too, and #747's follow-ups</a></li>
+  <li><code>merged</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/869">tests: D3D12 and loader tests skip with a reason under Wine</a></li>
+  <li><code>help</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/1419#issuecomment-7078475212">#1419</a>, <a href="https://github.com/ItsNotRexed/Leonida/pull/1405#issuecomment-7078475449">#1405</a>, <a href="https://github.com/ItsNotRexed/Leonida/pull/1413#issuecomment-7078475688">#1413</a>, <a href="https://github.com/ItsNotRexed/Leonida/pull/1411#issuecomment-7078475905">#1411</a> — tested GPU and translator changes on an RTX 3060</li>
+  <li><code>help</code> <a href="https://github.com/ItsNotRexed/Leonida/pull/1561#issuecomment-7079822874">#1561</a> — tested the Wine runner's CTest output expressions under Wine 11.22</li>
+</ul>
+
 <h4><a href="https://github.com/Supermedo/bloodborne_pc">Supermedo/bloodborne_pc</a> <sub>· Bloodborne running natively on PC · Oct 2026</sub></h4>
 <ul>
   <li><code>merged</code> <a href="https://github.com/Supermedo/bloodborne_pc/pull/36">Texture cache: keep GPU-written images over stale guest memory</a></li>
