@@ -3,10 +3,11 @@
 <h2>Contributions</h2>
 <p><sub>Things I've fixed or reported in other people's projects · updated November 2026</sub></p>
 
-<h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Nov 2026</sub></h4>
+<h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Dec 2026</sub></h4>
 <ul>
-  <li><code>open</code> <a href="https://github.com/storytold/pdfcraft/pull/7855">pdfcraft: Fill &amp; Sign: only the primary button draws in the signature pad</a></li>
-  <li><code>open</code> <a href="https://github.com/storytold/craft-contrib/pull/64">craft-contrib: RFC-0041: Add NetLabCraft to the suite</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2474">soundcraft: MIDI Editor: Alt-drag copies the selected notes (fixes #2332)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2473">soundcraft: MIDI Editor: show the playhead while playing (fixes #2330)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/pdfcraft/pull/7855">pdfcraft: Fill &amp; Sign: test that only the primary button draws in the signature pad</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/1344">soundcraft: Close plugin editors before the player's audio side is dropped</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/filmcraft/pull/3532">filmcraft: Export: write beside the destination and refuse the project's own media (part of #2793)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/wordcraft/pull/4631">wordcraft: Equations: a \name finishes where it can't continue (fixes #4255)</a></li>
@@ -18,6 +19,7 @@
   <li><code>merged</code> <a href="https://github.com/storytold/cadcraft/pull/2338">cadcraft: Command line: a LISP value at a prompt is the answer, not another expression (fixes #1920)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/soundcraft/pull/1149">soundcraft: Audio import: regression test for oversized Matroska element sizes (fixes #878)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/soundcraft/pull/1148">soundcraft: Bound the source span of stretch renders (fixes #895)</a></li>
+  <li><code>closed</code> <a href="https://github.com/storytold/craft-contrib/pull/64">craft-contrib: RFC-0064: Add NetLabCraft to the suite</a> — closed in favour of the Beta program, which new apps now go through</li>
   <li><code>issue</code> <a href="https://github.com/storytold/filmcraft/issues/3551">filmcraft: Import and relink can adopt the destination of an export in progress</a></li>
   <li><code>issue</code> <a href="https://github.com/storytold/soundcraft/issues/527">soundcraft: Linux: host VST3 and CLAP plugin editors (X11)</a></li>
   <li><code>help</code> <a href="https://github.com/storytold/pdfcraft/pull/7432">pdfcraft #7432</a> — tested native Wayland pen input on KDE Plasma with an XP-Pen tablet</li>
