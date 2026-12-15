@@ -1,17 +1,21 @@
 <a href="README.md">← Back</a>
 
 <h2>Contributions</h2>
-<p><sub>Things I've fixed or reported in other people's projects · updated November 2026</sub></p>
+<p><sub>Things I've fixed or reported in other people's projects · updated December 2026</sub></p>
 
-<h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Dec 2026</sub></h4>
+<h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, loopcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Dec 2026</sub></h4>
 <ul>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/164">loopcraft: Read a plugin's parameters and send it parameter changes at their frames (part of #162)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/161">loopcraft: Embed CLAP editors on Linux and FreeBSD, with the host's timer and file extensions (#158)</a> — waits for #50</li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2474">soundcraft: MIDI Editor: Alt-drag copies the selected notes (fixes #2332)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2473">soundcraft: MIDI Editor: show the playhead while playing (fixes #2330)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/pdfcraft/pull/7855">pdfcraft: Fill &amp; Sign: test that only the primary button draws in the signature pad</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/1344">soundcraft: Close plugin editors before the player's audio side is dropped</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/filmcraft/pull/3532">filmcraft: Export: write beside the destination and refuse the project's own media (part of #2793)</a></li>
-  <li><code>open</code> <a href="https://github.com/storytold/wordcraft/pull/4631">wordcraft: Equations: a \name finishes where it can't continue (fixes #4255)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/gridcraft/pull/2782">gridcraft: A height for every row sets the sheet's default row height (fixes #2762)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/160">loopcraft: Give each large fuzz session its own copy of the tone (fixes #157)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/156">loopcraft: Keep track of a floating CLAP editor until it is destroyed (fixes #154)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/wordcraft/pull/4631">wordcraft: Equations: a \name finishes where it can't continue (fixes #4255)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/soundcraft/pull/533">soundcraft: Plugin editor windows on Linux (VST3 and embedded CLAP, X11)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/filmcraft/pull/3474">filmcraft: Media cache: a folder of its own inside a custom location (fixes #2772)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/deckcraft/pull/1473">deckcraft: Spell check: don't check words longer than 100 characters (fixes #1175)</a></li>
