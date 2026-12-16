@@ -5,13 +5,23 @@
 
 <h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, loopcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Dec 2026</sub></h4>
 <ul>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/196">loopcraft: Keep the armed track on its track when tracks are inserted, deleted or moved (closes #193)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/189">loopcraft: MIDI import dialog: choose a SoundFont for the channels (closes #188)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/161">loopcraft: Embed CLAP editors on Linux and FreeBSD, with the host's timer and file extensions (#158)</a> — waits for #50</li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2474">soundcraft: MIDI Editor: Alt-drag copies the selected notes (fixes #2332)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2473">soundcraft: MIDI Editor: show the playhead while playing (fixes #2330)</a></li>
-  <li><code>open</code> <a href="https://github.com/storytold/pdfcraft/pull/7855">pdfcraft: Fill &amp; Sign: test that only the primary button draws in the signature pad</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/1344">soundcraft: Close plugin editors before the player's audio side is dropped</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/filmcraft/pull/3532">filmcraft: Export: write beside the destination and refuse the project's own media (part of #2793)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/gridcraft/pull/2782">gridcraft: A height for every row sets the sheet's default row height (fixes #2762)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/197">loopcraft: Tell hosted CLAP and VST3 plugins the loop region (closes #194)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/178">loopcraft: Group playlist tracks under a header row that folds and mutes them (closes #172)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/187">loopcraft: Export dialog: a MIDI file's "as heard" and "one track" (closes #184)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/186">loopcraft: List your own templates under File ▸ New from template (closes #182)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/183">loopcraft: Manual: drop known limits LoopCraft no longer has (closes #181)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/179">loopcraft: Manual: list Ogg Vorbis export and what packages hold (closes #174)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/175">loopcraft: A release per note (closes #173)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/169">loopcraft: Automate an installed plugin's parameters (closes #162)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/pdfcraft/pull/7855">pdfcraft: Fill &amp; Sign: test that only the primary button draws in the signature pad</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/164">loopcraft: Read a plugin's parameters and send it parameter changes at their frames (part of #162)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/160">loopcraft: Give each large fuzz session its own copy of the tone (fixes #157)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/156">loopcraft: Keep track of a floating CLAP editor until it is destroyed (fixes #154)</a></li>
