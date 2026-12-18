@@ -5,14 +5,16 @@
 
 <h4><a href="https://github.com/storytold">storytold</a> <sub>· soundcraft, loopcraft, filmcraft, deckcraft, wordcraft, gridcraft, cadcraft, pdfcraft, craft-contrib · Oct – Dec 2026</sub></h4>
 <ul>
-  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/196">loopcraft: Keep the armed track on its track when tracks are inserted, deleted or moved (closes #193)</a></li>
-  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/189">loopcraft: MIDI import dialog: choose a SoundFont for the channels (closes #188)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/295">loopcraft: Unpack a zip package into a folder of its own (closes #235)</a></li>
+  <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/296">loopcraft: Ask a token of every control channel request (closes #231, part of #234)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/loopcraft/pull/161">loopcraft: Embed CLAP editors on Linux and FreeBSD, with the host's timer and file extensions (#158)</a> — waits for #50</li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2474">soundcraft: MIDI Editor: Alt-drag copies the selected notes (fixes #2332)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/2473">soundcraft: MIDI Editor: show the playhead while playing (fixes #2330)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/soundcraft/pull/1344">soundcraft: Close plugin editors before the player's audio side is dropped</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/filmcraft/pull/3532">filmcraft: Export: write beside the destination and refuse the project's own media (part of #2793)</a></li>
   <li><code>open</code> <a href="https://github.com/storytold/gridcraft/pull/2782">gridcraft: A height for every row sets the sheet's default row height (fixes #2762)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/196">loopcraft: Keep the armed track on its track when tracks are inserted, deleted or moved (closes #193)</a></li>
+  <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/189">loopcraft: MIDI import dialog: choose a SoundFont for the channels (closes #188)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/197">loopcraft: Tell hosted CLAP and VST3 plugins the loop region (closes #194)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/178">loopcraft: Group playlist tracks under a header row that folds and mutes them (closes #172)</a></li>
   <li><code>merged</code> <a href="https://github.com/storytold/loopcraft/pull/187">loopcraft: Export dialog: a MIDI file's "as heard" and "one track" (closes #184)</a></li>
